@@ -10,7 +10,7 @@ A responsive, accessible static homepage featuring Python Bingo, PyNetLab, Smith
 
 ## Website
 
-https://thomasmacmullen-dotcom.github.io/
+https://thomasmacmullen.github.io/
 
 ## Development
 
